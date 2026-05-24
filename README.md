@@ -1,9 +1,7 @@
 # PrepAI — AI Interview Intelligence Platform
 
 Enterprise-grade AI-powered interview preparation platform. Practice realistic technical interviews, get Gemini-powered feedback, upload resumes for ATS analysis, and track your progress with analytics.
-
 ---
-
 ## Repository Info (for GitHub)
 
 | Field | Suggested value |
